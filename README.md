@@ -100,7 +100,8 @@ emitter.emit('foo', 42); // Error: Argument of type 'number' is not assignable t
 Alternatively, you can use the provided `Emitter` type:
 
 ```ts
-import mitt, { Emitter } from 'mitt';
+import mitt from 'mitt';
+import type { Emitter } from 'mitt';
 
 type Events = {
   foo: string;
